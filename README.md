@@ -22,6 +22,7 @@ The project demonstrates skills in **risk assessment, financial review, underwri
 - **Submission File:** Application and financial information of the insured
 - **Lexington Healthcare Rating Tool (Excel):** Used to calculate base premium and apply underwriting adjustments
 - **Quote Template (Word):** Used to prepare the final professional insurance quote
+- data files available at https://drive.google.com/drive/u/0/folders/1iAJNTpT1BPRcO3R7tm6Ox4pQ86gHWvU3 
 
 ---
 
